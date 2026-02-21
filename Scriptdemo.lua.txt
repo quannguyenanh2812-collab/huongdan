@@ -3,10 +3,10 @@ loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V
        local Window = MakeWindow({
          Hub = {
          Title = "AQ Hub",
-         Animation = "Youtube: AQ Hub"
+         Animation = "Discord:  aihoi??"
          },
-        Key = {
-        KeySystem = false,
+        Key = {ANHQUAN2812
+        KeySystem = True,
         Title = "Key System",
         Description = "",
         KeyLink = "",
@@ -21,7 +21,7 @@ loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V
   })
 
        MinimizeButton({
-       Image = "http://www.roblox.com/asset/?id=83190276951914",
+       Image = "http://www.roblox.com/asset/?id=1076805417",
        Size = {60, 60},
        Color = Color3.fromRGB(10, 10, 10),
        Corner = true,
@@ -31,7 +31,7 @@ loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V
       
 ------ Tab
      local Tab1o = MakeTab({Name = "Script Farm"})
-     local Tab2o = MakeTab({Name = "Script Hop"})
+     local Tab2o = MakeTab({Name = "Script Hop,VIP"})
 ------- BUTTON
     
     AddButton(Tab1o, {
@@ -49,5 +49,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/realredz/BloxFruits/r
      Name = "Nana Hub",
     Callback = function()
 	  loadstring(game:HttpGet("https://raw.githubusercontent.com/NaNacuti/nanabeo/refs/heads/main/NaNaTVHub.lua"))()
+  end
+  })
+  AddButton(Tab2o, {
+     Name = "Sever VIP",
+    Callback = function()
+	  loadstring(game:HttpGet("https://pastefy.app/US0MtPIY/raw"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/xSync-gg/VisionX/refs/heads/main/Server_Finder.lua"))() 
   end
   })
